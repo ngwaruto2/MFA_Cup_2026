@@ -1,0 +1,10 @@
+mkdir - i used that command to create a folder.
+i didnt encounter any mistake
+cd - i used that command to change directory or to navigate in a foldeer.
+cd .. - i used that command to move back.
+rm - i use that command to delete a folder or a file and i didnt encounter any mistake.
+touch - i used it to create a file.
+ls - i used that command to list or check inside a folder.
+mv - i used that command to rename or move a folder or file and i encountered a little challenge but managed to work it out.
+cp - i used it to coppy folder or a file.
+
